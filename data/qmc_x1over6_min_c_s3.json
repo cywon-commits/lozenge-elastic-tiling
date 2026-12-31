@@ -1,0 +1,17 @@
+{
+ "structure": "x1over6_min_c",
+ "L": 36,
+ "beta": 36.0,
+ "h": 0.13,
+ "seed": 3,
+ "ntherm": 1200,
+ "nmeas": 6000,
+ "S_lieb": 36.0,
+ "e": -0.6701275934499316,
+ "e_err": 0.00016961999479547077,
+ "m": 0.027771990740740736,
+ "m_lieb": 0.027777777777777776,
+ "e0": -0.6665172346536352,
+ "commit_lozenge_elastic_tiling": "4f46141cb80271394dc56bc69c8385f1a5745f3a",
+ "commit_lozenge_quantum_tiling": "0c4bcee6202eebf1ac7ec2993a1271bbf7b4bda9"
+}

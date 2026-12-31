@@ -1,0 +1,17 @@
+{
+ "structure": "x3over5_min_c_with_hubs",
+ "L": 30,
+ "beta": 36.0,
+ "h": 0.22,
+ "seed": 2,
+ "ntherm": 1200,
+ "nmeas": 6000,
+ "S_lieb": 90.0,
+ "e": -0.67545508744856,
+ "e_err": 0.00014431284609325832,
+ "m": 0.09999962962962965,
+ "m_lieb": 0.1,
+ "e0": -0.6534551689300414,
+ "commit_lozenge_elastic_tiling": "4f46141cb80271394dc56bc69c8385f1a5745f3a",
+ "commit_lozenge_quantum_tiling": "0c4bcee6202eebf1ac7ec2993a1271bbf7b4bda9"
+}
