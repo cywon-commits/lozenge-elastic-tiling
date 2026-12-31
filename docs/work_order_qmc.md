@@ -50,3 +50,16 @@ de = e0 - [e_sq + (e_dice - e_sq) x] with x = M/M_dice, e_sq = -0.669437, e_dice
 
 Pass if de < 0 for the 1/3 arrangement by more than three standard errors. Reference: the Paper I 1/3 crystal has
 de = -4.53(9)e-3 J and acoustic cost c = 0.772; the new arrangement has c = 0.421.
+
+## Task B: square lattice in a field (spin-flop term)
+
+Goal: the energy gain of the canted square (stripe) state, G_sq(h) - G_sq(0), up to h = 1.5 J. The hull analysis so far
+used a constant susceptibility, -chi h^2 / 2 with chi = 0.065/J; whether the 1/3 and 3/5 plateaus survive at
+g ~ 0.03-0.1 J depends on the field dependence of chi.
+
+- Structure: the square-type (stripe) tiling of Paper I, `data/paper/structs_L36.pkl` key `square`, L = 36.
+- Runs: `qmc_ckpt.py` at beta = 36, h = 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1.0, 1.2, 1.5, one seed each (1200 + 6000 sweeps).
+- The printed e already contains the Zeeman term, so G_sq(h) = e(h). Report e(h), its error and m(h).
+- Unit test: e(h -> 0) agrees with the Paper I value -0.669437 within the finite-size shift of L = 36, and m(h)/h at small h
+  is close to 0.065-0.075.
+- Output: `data/qmc_square_field.csv` with columns h, e, e_err, m, m_err.
